@@ -1,0 +1,14 @@
+# Chaves secretas
+.env
+.env.*
+
+# Dependências
+node_modules/
+
+# Logs
+npm-debug.log*
+error.log
+
+# Arquivos temporários
+.DS_Store
+Thumbs.db
